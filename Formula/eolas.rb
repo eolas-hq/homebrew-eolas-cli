@@ -5,9 +5,9 @@
 class Eolas < Formula
   desc "Eolas CLI - terminal access to the Eolas platform API"
   homepage "https://github.com/eolas-hq/homebrew-eolas-cli"
-  version "0.1.18618"
-  url "https://github.com/eolas-hq/homebrew-eolas-cli/releases/download/v0.1.18618/eolas-0.1.18618-osx-arm64.tar.gz"
-  sha256 "8e4180216cd93606d64836407fa6158e30d37da59f6c2bb5875f043ac0eb599a"
+  version "0.1.18815"
+  url "https://github.com/eolas-hq/homebrew-eolas-cli/releases/download/v0.1.18815/eolas-0.1.18815-osx-arm64.tar.gz"
+  sha256 "2db2661162938b9b72b459fbb7c8de8f54fd63c11e7e1c81dfaf1c853f467f96"
 
   depends_on :macos
   depends_on arch: :arm64
